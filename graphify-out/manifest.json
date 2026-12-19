@@ -1,0 +1,267 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1797685106.7850657,
+    "seen": 1797694296.850086,
+    "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
+    "semantic_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
+    "ast_empty": true
+  },
+  "assets/models/manifest.json": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8500912,
+    "ast_hash": "5dfa0903fc4768f1c4172a606333aed0",
+    "semantic_hash": "5dfa0903fc4768f1c4172a606333aed0"
+  },
+  "src/client/AnimPack.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8501291,
+    "ast_hash": "d4606024e68c11859c5e5f8f8110a641",
+    "semantic_hash": "d4606024e68c11859c5e5f8f8110a641"
+  },
+  "src/client/EggCarryClient.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8501496,
+    "ast_hash": "1fa5bd5cb892c4bee7285acc620707ec",
+    "semantic_hash": "1fa5bd5cb892c4bee7285acc620707ec"
+  },
+  "src/client/EggInventory.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8501673,
+    "ast_hash": "d96afa9647d5dd181b8cba3765d43b46",
+    "semantic_hash": "d96afa9647d5dd181b8cba3765d43b46"
+  },
+  "src/client/IntroCutsceneClient.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8501835,
+    "ast_hash": "8c73fd22178c3bb020e67fadd27bb1d4",
+    "semantic_hash": "8c73fd22178c3bb020e67fadd27bb1d4"
+  },
+  "src/client/JumpMinigameClient.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8501987,
+    "ast_hash": "07c81e6fd27fe044a8a030e03f7e0ef9",
+    "semantic_hash": "07c81e6fd27fe044a8a030e03f7e0ef9"
+  },
+  "src/client/MonsterPrivacy.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8502128,
+    "ast_hash": "3132389a99d8dceab0f47134b02d8fdd",
+    "semantic_hash": "3132389a99d8dceab0f47134b02d8fdd"
+  },
+  "src/client/StationClient.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.850232,
+    "ast_hash": "21b4df10ba720eb33310ab197e82c74b",
+    "semantic_hash": "21b4df10ba720eb33310ab197e82c74b"
+  },
+  "src/client/StationUpgradeClient.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8502462,
+    "ast_hash": "a5e96def68d4fffb69d56489520513bb",
+    "semantic_hash": "a5e96def68d4fffb69d56489520513bb"
+  },
+  "src/client/TrailShopClient.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.850261,
+    "ast_hash": "3fbcf6fadcc7849ee4bfcb22bf41d3ee",
+    "semantic_hash": "3fbcf6fadcc7849ee4bfcb22bf41d3ee"
+  },
+  "src/gui/DevPanelGui/DevPanelClient.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8502753,
+    "ast_hash": "6fc2cd967e87075e9e1371ae493e55a1",
+    "semantic_hash": "6fc2cd967e87075e9e1371ae493e55a1"
+  },
+  "src/gui/SpeedJumpShopGui/ShopClientController.client.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8502927,
+    "ast_hash": "22ea7e8b6108f28b3205874a435066a4",
+    "semantic_hash": "22ea7e8b6108f28b3205874a435066a4"
+  },
+  "src/server/AnimServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8503468,
+    "ast_hash": "753d96bf515c36cf52ca3ed1660ff97c",
+    "semantic_hash": "753d96bf515c36cf52ca3ed1660ff97c"
+  },
+  "src/server/DevPanelServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.850362,
+    "ast_hash": "6bb8ace468fab67da10d8c86e94f1ef1",
+    "semantic_hash": "6bb8ace468fab67da10d8c86e94f1ef1"
+  },
+  "src/server/EconomyFix.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8503766,
+    "ast_hash": "9f3075494c113c96c73b5ac21112bf88",
+    "semantic_hash": "9f3075494c113c96c73b5ac21112bf88"
+  },
+  "src/server/EggCarry.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8503911,
+    "ast_hash": "3ef13c323e6016d01e27580772655a22",
+    "semantic_hash": "3ef13c323e6016d01e27580772655a22"
+  },
+  "src/server/EggInventory.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8504045,
+    "ast_hash": "65cdc6090688362363f6ed79db77c385",
+    "semantic_hash": "65cdc6090688362363f6ed79db77c385"
+  },
+  "src/server/EggMonsterSpawner.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8504188,
+    "ast_hash": "ce7f5f0a546d3f76d538eea5600c3667",
+    "semantic_hash": "ce7f5f0a546d3f76d538eea5600c3667"
+  },
+  "src/server/HatchAnimation.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8504329,
+    "ast_hash": "ccfe283c6852a0029f53c8734ca34c8b",
+    "semantic_hash": "ccfe283c6852a0029f53c8734ca34c8b"
+  },
+  "src/server/IntroCutsceneServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8504467,
+    "ast_hash": "36288cfe14f1c1bb1c21f46306e5ab90",
+    "semantic_hash": "36288cfe14f1c1bb1c21f46306e5ab90"
+  },
+  "src/server/JumpMinigameServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8504608,
+    "ast_hash": "c4013c83163a9c506287be7550aee6c6",
+    "semantic_hash": "c4013c83163a9c506287be7550aee6c6"
+  },
+  "src/server/LobbyStageSpeedGuard.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8504744,
+    "ast_hash": "b3c04d094c8ceee393440a2208af923a",
+    "semantic_hash": "b3c04d094c8ceee393440a2208af923a"
+  },
+  "src/server/PetIncome.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8504884,
+    "ast_hash": "44649bafc38d538b8ff7bf4036c3b1c4",
+    "semantic_hash": "44649bafc38d538b8ff7bf4036c3b1c4"
+  },
+  "src/server/PlayerDataSave.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8505023,
+    "ast_hash": "1f756bfc24bb535e2bf3a305d04a72fe",
+    "semantic_hash": "1f756bfc24bb535e2bf3a305d04a72fe"
+  },
+  "src/server/SpeedJumpShopServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8505163,
+    "ast_hash": "98ca2b8edf25be304bed4aa34b5a3586",
+    "semantic_hash": "98ca2b8edf25be304bed4aa34b5a3586"
+  },
+  "src/server/StageBoundary.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.850531,
+    "ast_hash": "dcb640321626dd1ae1bd4f1b1d6c2777",
+    "semantic_hash": "dcb640321626dd1ae1bd4f1b1d6c2777"
+  },
+  "src/server/StationSystem.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8505456,
+    "ast_hash": "474f46ada68be0b8ae41a3b8f13d3f90",
+    "semantic_hash": "474f46ada68be0b8ae41a3b8f13d3f90"
+  },
+  "src/server/StationUpgradeServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8505595,
+    "ast_hash": "65dc8b11722c2e7e8c161583e8a0d04f",
+    "semantic_hash": "65dc8b11722c2e7e8c161583e8a0d04f"
+  },
+  "src/server/TabLeaderboardServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8505733,
+    "ast_hash": "3bd0690c6fd4a2d2ad5caa5285321638",
+    "semantic_hash": "3bd0690c6fd4a2d2ad5caa5285321638"
+  },
+  "src/server/TrailShopServer.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8505874,
+    "ast_hash": "fc9101601f92c8ae5c143e8c3b1e559c",
+    "semantic_hash": "fc9101601f92c8ae5c143e8c3b1e559c"
+  },
+  "src/server/eggs.server.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.850602,
+    "ast_hash": "1978cbbda502df90cbbcc143a3c60c62",
+    "semantic_hash": "1978cbbda502df90cbbcc143a3c60c62"
+  },
+  "src/serverstorage/MonsterFactory.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8506162,
+    "ast_hash": "9dad5487bd1e1d599e8ccba29b6c0b4e",
+    "semantic_hash": "9dad5487bd1e1d599e8ccba29b6c0b4e"
+  },
+  "src/serverstorage/PetFactory.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.850631,
+    "ast_hash": "1bb897186d75ed11fa2021e93b90d4e1",
+    "semantic_hash": "1bb897186d75ed11fa2021e93b90d4e1"
+  },
+  "src/serverstorage/StagePropsLib.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.850645,
+    "ast_hash": "759df4230b24068fcc1dbf25d555921e",
+    "semantic_hash": "759df4230b24068fcc1dbf25d555921e"
+  },
+  "src/serverstorage/StationTierConfig_OLD.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8506591,
+    "ast_hash": "71f86601e0ddd46b09ad6574a3041fa4",
+    "semantic_hash": "71f86601e0ddd46b09ad6574a3041fa4"
+  },
+  "src/shared/GameConfig.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8506732,
+    "ast_hash": "b473f31d73ad966790ee113ca8913d62",
+    "semantic_hash": "b473f31d73ad966790ee113ca8913d62"
+  },
+  "src/shared/IntroCutsceneConfig.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8506882,
+    "ast_hash": "03b1a524dda6082fd587aa13321883cb",
+    "semantic_hash": "03b1a524dda6082fd587aa13321883cb"
+  },
+  "src/shared/ShopConfig.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8507025,
+    "ast_hash": "5f3237948ca18a000ab045480102b596",
+    "semantic_hash": "5f3237948ca18a000ab045480102b596"
+  },
+  "src/shared/ShopExtra.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8507166,
+    "ast_hash": "fe893e07436a7ea2da83ee0a9f6c8c18",
+    "semantic_hash": "fe893e07436a7ea2da83ee0a9f6c8c18"
+  },
+  "src/shared/ShopOrder.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8507307,
+    "ast_hash": "708ef80ca096c480097768c43b061458",
+    "semantic_hash": "708ef80ca096c480097768c43b061458"
+  },
+  "src/shared/ShopProductIds.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8507447,
+    "ast_hash": "3b27176c4e2140d1462adc0239743826",
+    "semantic_hash": "3b27176c4e2140d1462adc0239743826"
+  },
+  "src/shared/StationTierConfig.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8507593,
+    "ast_hash": "e533d961b1668944a523ad140260e6de",
+    "semantic_hash": "e533d961b1668944a523ad140260e6de"
+  },
+  "src/shared/TrailConfig.luau": {
+    "mtime": 1797694172.0,
+    "seen": 1797694296.8507736,
+    "ast_hash": "6315e744e86df6c9c729180037de323f",
+    "semantic_hash": "6315e744e86df6c9c729180037de323f"
+  }
+}

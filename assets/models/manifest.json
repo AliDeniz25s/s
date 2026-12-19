@@ -1,0 +1,4660 @@
+{
+ "source": "GAME_DUMP_V2 PlaceId=97760612632920 generated 2026-12-19T15:25:17Z",
+ "stages": {
+  "Stage_4_Frost": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "40",
+    "ObstacleHeight": "627",
+    "PropSet": "ice",
+    "StageIndex": "4",
+    "Theme": "Frost"
+   },
+   "propKinds": {
+    "icespike": 27,
+    "bubbles": 15,
+    "pine": 15,
+    "rock": 13,
+    "snowman": 15,
+    "crystal": 17
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_5_Magma": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "46",
+    "ObstacleHeight": "767",
+    "PropSet": "lava",
+    "StageIndex": "5",
+    "Theme": "Magma"
+   },
+   "propKinds": {
+    "thorns": 15,
+    "lavapool": 11,
+    "boulder": 11,
+    "brazier": 12,
+    "rock": 22,
+    "deadtree": 15,
+    "spire": 16
+   },
+   "structure": [
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_6_Shadow": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "52",
+    "ObstacleHeight": "922",
+    "PropSet": "shadow",
+    "StageIndex": "6",
+    "Theme": "Shadow"
+   },
+   "propKinds": {
+    "spire": 16,
+    "deadtree": 16,
+    "neonpillar": 15,
+    "tombstone": 22,
+    "skull": 14,
+    "portal": 13,
+    "thorns": 10
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_7_Crystal": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "58",
+    "ObstacleHeight": "1092",
+    "PropSet": "crystal",
+    "StageIndex": "7",
+    "Theme": "Crystal"
+   },
+   "propKinds": {
+    "crystal": 45,
+    "arch": 15,
+    "obelisk": 14,
+    "rock": 16,
+    "floaters": 14
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_8_Candy": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "64",
+    "ObstacleHeight": "1277",
+    "PropSet": "candy",
+    "StageIndex": "8",
+    "Theme": "Candy"
+   },
+   "propKinds": {
+    "lollipop": 22,
+    "cupcake": 18,
+    "gumdrop": 29,
+    "candycane": 39
+   },
+   "structure": [
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_9_Galaxy": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "70",
+    "ObstacleHeight": "1477",
+    "PropSet": "cosmic",
+    "StageIndex": "9",
+    "Theme": "Galaxy"
+   },
+   "propKinds": {
+    "floaters": 24,
+    "obelisk": 13,
+    "neonpillar": 22,
+    "rod": 10,
+    "portal": 13,
+    "planet": 18,
+    "crystal": 8
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_10_Solar": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "76",
+    "ObstacleHeight": "1692",
+    "PropSet": "solar",
+    "StageIndex": "10",
+    "Theme": "Solar"
+   },
+   "propKinds": {
+    "banner": 13,
+    "pyramid": 23,
+    "brazier": 12,
+    "obelisk": 15,
+    "arch": 17,
+    "lantern": 13,
+    "pillar": 16
+   },
+   "structure": [
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_11_Royal": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "82",
+    "ObstacleHeight": "1922",
+    "PropSet": "royal",
+    "StageIndex": "11",
+    "Theme": "Royal"
+   },
+   "propKinds": {
+    "pillar": 34,
+    "arch": 15,
+    "lantern": 16,
+    "obelisk": 10,
+    "banner": 11,
+    "brazier": 23
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_12_Dragon": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "88",
+    "ObstacleHeight": "2162",
+    "PropSet": "dragon",
+    "StageIndex": "12",
+    "Theme": "Dragon"
+   },
+   "propKinds": {
+    "thorns": 21,
+    "spire": 22,
+    "banner": 9,
+    "brazier": 13,
+    "bones": 17,
+    "boulder": 14,
+    "skull": 13
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_13_Void": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "94",
+    "ObstacleHeight": "2402",
+    "PropSet": "void",
+    "StageIndex": "13",
+    "Theme": "Void"
+   },
+   "propKinds": {
+    "crystal": 17,
+    "obelisk": 24,
+    "neonpillar": 15,
+    "thorns": 13,
+    "floaters": 18,
+    "spire": 16,
+    "portal": 9
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_3_Mud": {
+   "attrs": {
+    "ExtendedDepth": "0",
+    "ExtendedWidth": "138.68467203776038",
+    "ObstacleHeight": "300.4941101074219",
+    "PropSet": "swamp",
+    "StageIndex": "3",
+    "Theme": "Mud"
+   },
+   "propKinds": {
+    "lilypad": 5,
+    "pool": 11,
+    "reeds": 5,
+    "deadtree": 9,
+    "stump": 6,
+    "mushroom": 5,
+    "bush": 9
+   },
+   "structure": [
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_1_Meadow": {
+   "attrs": {
+    "ExtendedDepth": "0",
+    "ExtendedWidth": "16",
+    "ObstacleHeight": "37.00599670410156",
+    "PropSet": "meadow",
+    "StageIndex": "1",
+    "Theme": "Meadow"
+   },
+   "propKinds": {
+    "tree": 3,
+    "rock": 1,
+    "bush": 9,
+    "flower": 8,
+    "stump": 2,
+    "mushroom": 2
+   },
+   "structure": [
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_2_Desert": {
+   "attrs": {
+    "ExtendedDepth": "0",
+    "ExtendedWidth": "77.34233601888019",
+    "ObstacleHeight": "103.00599670410156",
+    "PropSet": "desert",
+    "StageIndex": "2",
+    "Theme": "Desert"
+   },
+   "propKinds": {
+    "dune": 5,
+    "rock": 4,
+    "bones": 1,
+    "deadtree": 5,
+    "obelisk": 8,
+    "pyramid": 3,
+    "cactus": 5
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_14_EmberMauler": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "100",
+    "PairId": "2",
+    "PropSet": "lava"
+   },
+   "propKinds": {
+    "deadtree": 26,
+    "brazier": 12,
+    "lavapool": 17,
+    "spire": 17,
+    "boulder": 19,
+    "thorns": 6,
+    "rock": 14
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_15_FrostYeti": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "106",
+    "PairId": "3",
+    "PropSet": "ice"
+   },
+   "propKinds": {
+    "icespike": 33,
+    "rock": 21,
+    "pine": 21,
+    "crystal": 11,
+    "snowman": 17,
+    "bubbles": 9
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_16_JungleBruiser": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "112",
+    "PairId": "4",
+    "PropSet": "jungle"
+   },
+   "propKinds": {
+    "totem": 20,
+    "reeds": 15,
+    "bamboo": 19,
+    "tree": 20,
+    "flower": 16,
+    "bush": 10,
+    "mushroom": 14
+   },
+   "structure": [
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_17_DuneBasher": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "118",
+    "PairId": "7",
+    "PropSet": "desert"
+   },
+   "propKinds": {
+    "obelisk": 11,
+    "deadtree": 19,
+    "dune": 15,
+    "cactus": 15,
+    "rock": 19,
+    "bones": 17,
+    "pyramid": 18
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_18_RoyalApe": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "124",
+    "PairId": "8",
+    "PropSet": "royal"
+   },
+   "propKinds": {
+    "obelisk": 14,
+    "brazier": 18,
+    "arch": 19,
+    "pillar": 26,
+    "lantern": 14,
+    "banner": 23
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_19_VoidRaptorian": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "130",
+    "PairId": "10",
+    "PropSet": "void"
+   },
+   "propKinds": {
+    "thorns": 16,
+    "floaters": 13,
+    "crystal": 17,
+    "portal": 14,
+    "obelisk": 27,
+    "neonpillar": 14,
+    "spire": 13
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_20_GlacierWarden": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "136",
+    "PairId": "12",
+    "PropSet": "ice"
+   },
+   "propKinds": {
+    "snowman": 18,
+    "pine": 17,
+    "crystal": 18,
+    "rock": 21,
+    "bubbles": 14,
+    "icespike": 27
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_21_PlagueReaver": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "142",
+    "PairId": "13",
+    "PropSet": "toxic"
+   },
+   "propKinds": {
+    "thorns": 12,
+    "pool": 22,
+    "deadtree": 11,
+    "barrel": 21,
+    "mushroom": 21,
+    "reeds": 12,
+    "bubbles": 19
+   },
+   "structure": [
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_22_AbyssLurker": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "148",
+    "PairId": "15",
+    "PropSet": "void"
+   },
+   "propKinds": {
+    "floaters": 10,
+    "portal": 15,
+    "neonpillar": 23,
+    "obelisk": 20,
+    "thorns": 19,
+    "crystal": 17,
+    "spire": 13
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_23_BoneTyrant": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "154",
+    "PairId": "16",
+    "PropSet": "bones"
+   },
+   "propKinds": {
+    "deadtree": 12,
+    "bones": 45,
+    "tombstone": 20,
+    "skull": 17,
+    "thorns": 12,
+    "pillar": 14
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_24_DuskDirewolf": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "160",
+    "PairId": "18",
+    "PropSet": "shadow"
+   },
+   "propKinds": {
+    "spire": 13,
+    "deadtree": 18,
+    "portal": 26,
+    "tombstone": 20,
+    "thorns": 15,
+    "skull": 14,
+    "neonpillar": 17
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_25_MagmaBuffalo": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "166",
+    "PairId": "19",
+    "PropSet": "lava"
+   },
+   "propKinds": {
+    "deadtree": 21,
+    "rock": 16,
+    "lavapool": 13,
+    "boulder": 19,
+    "spire": 21,
+    "thorns": 15,
+    "brazier": 15
+   },
+   "structure": [
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_26_FrostmaneLion": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "172",
+    "PairId": "20",
+    "PropSet": "ice"
+   },
+   "propKinds": {
+    "bubbles": 17,
+    "icespike": 32,
+    "rock": 23,
+    "pine": 18,
+    "snowman": 15,
+    "crystal": 15
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_27_ThornBoar": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "178",
+    "PairId": "21",
+    "PropSet": "jungle"
+   },
+   "propKinds": {
+    "reeds": 26,
+    "tree": 22,
+    "bamboo": 16,
+    "flower": 14,
+    "totem": 13,
+    "mushroom": 13,
+    "bush": 20
+   },
+   "structure": [
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_28_StormhoofStag": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "184",
+    "PairId": "22",
+    "PropSet": "storm"
+   },
+   "propKinds": {
+    "neonpillar": 22,
+    "rock": 17,
+    "banner": 19,
+    "boulder": 15,
+    "pine": 16,
+    "cloud": 19,
+    "rod": 17
+   },
+   "structure": [
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_29_SwampCrocodon": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "190",
+    "PairId": "26",
+    "PropSet": "swamp"
+   },
+   "propKinds": {
+    "reeds": 20,
+    "pool": 19,
+    "deadtree": 18,
+    "bush": 23,
+    "stump": 11,
+    "lilypad": 17,
+    "mushroom": 15
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_30_AbyssalMegalodon": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "196",
+    "PairId": "27",
+    "PropSet": "void"
+   },
+   "propKinds": {
+    "thorns": 17,
+    "portal": 21,
+    "crystal": 21,
+    "neonpillar": 17,
+    "obelisk": 14,
+    "spire": 18,
+    "floaters": 18
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_31_BoneGator": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "202",
+    "PairId": "28",
+    "PropSet": "bones"
+   },
+   "propKinds": {
+    "thorns": 14,
+    "bones": 44,
+    "deadtree": 15,
+    "pillar": 21,
+    "tombstone": 14,
+    "skull": 13
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_32_LavaSalamander": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "208",
+    "PairId": "29",
+    "PropSet": "lava"
+   },
+   "propKinds": {
+    "boulder": 24,
+    "deadtree": 18,
+    "brazier": 17,
+    "rock": 18,
+    "lavapool": 10,
+    "spire": 19,
+    "thorns": 19
+   },
+   "structure": [
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_33_IceSerpent": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "214",
+    "PairId": "30",
+    "PropSet": "ice"
+   },
+   "propKinds": {
+    "snowman": 27,
+    "crystal": 10,
+    "pine": 22,
+    "icespike": 42,
+    "bubbles": 18,
+    "rock": 7
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_34_GoldenLeviathan": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "220",
+    "PairId": "32",
+    "PropSet": "solar"
+   },
+   "propKinds": {
+    "pyramid": 20,
+    "arch": 24,
+    "banner": 12,
+    "obelisk": 16,
+    "brazier": 16,
+    "pillar": 24,
+    "lantern": 18
+   },
+   "structure": [
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 4
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    }
+   ]
+  },
+  "Stage_35_GraniteGolem": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "226",
+    "PairId": "33",
+    "PropSet": "stone"
+   },
+   "propKinds": {
+    "arch": 20,
+    "pillar": 21,
+    "boulder": 19,
+    "rock": 17,
+    "banner": 12,
+    "totem": 22,
+    "obelisk": 19
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 6
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 2
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_36_MagmaGolem": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "232",
+    "PairId": "35",
+    "PropSet": "lava"
+   },
+   "propKinds": {
+    "spire": 16,
+    "thorns": 15,
+    "brazier": 22,
+    "deadtree": 18,
+    "boulder": 23,
+    "rock": 19,
+    "lavapool": 15
+   },
+   "structure": [
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 3
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 6
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  },
+  "Stage_37_FrostGiant": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "238",
+    "PairId": "37",
+    "PropSet": "ice"
+   },
+   "propKinds": {
+    "icespike": 39,
+    "crystal": 20,
+    "rock": 16,
+    "pine": 18,
+    "snowman": 15,
+    "bubbles": 19
+   },
+   "structure": [
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    },
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 6
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 3
+    }
+   ]
+  },
+  "Stage_38_CosmicGuardian": {
+   "attrs": {
+    "ExtendedDepth": "1000",
+    "ExtendedWidth": "244",
+    "PairId": "40",
+    "PropSet": "cosmic"
+   },
+   "propKinds": {
+    "planet": 21,
+    "floaters": 22,
+    "crystal": 19,
+    "portal": 18,
+    "neonpillar": 12,
+    "obelisk": 18,
+    "rod": 21
+   },
+   "structure": [
+    {
+     "name": "wall",
+     "class": "Part",
+     "count": 6
+    },
+    {
+     "name": "obsticle",
+     "class": "Part",
+     "count": 3
+    },
+    {
+     "name": "floor",
+     "class": "Part",
+     "count": 1
+    }
+   ]
+  }
+ },
+ "models": [
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "fences (player areas)/Fence"
+  },
+  {
+   "service": "Workspace",
+   "path": "floor/floor"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "trees/GeneratedTrees/BlockyTree"
+  },
+  {
+   "service": "Workspace",
+   "path": "StationUpgradeWorkshop",
+   "pivot": [
+    100.0,
+    -1.6,
+    10.2
+   ],
+   "primary": "Floor",
+   "tags": [
+    "StationUpgradeShop"
+   ],
+   "attrs": {
+    "StationUpgradeWorkshop": "true"
+   }
+  },
+  {
+   "service": "Workspace",
+   "path": "TrailShop"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "Assets/MonsterRigs/EggShellFiendRig",
+   "pivot": [
+    9.9,
+    3.9,
+    6.4
+   ],
+   "primary": "HumanoidRootPart"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_1/Treadmill",
+   "pivot": [
+    -113.0,
+    -1.3,
+    115.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "1",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_1/Trampoline",
+   "pivot": [
+    -115.0,
+    -0.8,
+    106.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "1",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_2/Treadmill",
+   "pivot": [
+    -113.0,
+    -1.3,
+    -13.6
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "2",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_2/Trampoline",
+   "pivot": [
+    -115.0,
+    -0.8,
+    -22.6
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "2",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_3/Treadmill",
+   "pivot": [
+    203.8,
+    -1.3,
+    106.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "3",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_3/Trampoline",
+   "pivot": [
+    205.8,
+    -0.8,
+    115.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "3",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_4/Treadmill",
+   "pivot": [
+    -12.1,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "4",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_4/Trampoline",
+   "pivot": [
+    -21.1,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "4",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_5/Treadmill",
+   "pivot": [
+    -74.1,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "5",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_5/Trampoline",
+   "pivot": [
+    -83.1,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "5",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_6/Treadmill",
+   "pivot": [
+    115.4,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "6",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_6/Trampoline",
+   "pivot": [
+    106.4,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "6",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_7/Treadmill",
+   "pivot": [
+    203.8,
+    -1.3,
+    41.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "7",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_7/Trampoline",
+   "pivot": [
+    205.8,
+    -0.8,
+    50.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "7",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_8/Treadmill",
+   "pivot": [
+    53.4,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "8",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_8/Trampoline",
+   "pivot": [
+    44.4,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "8",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_9/Treadmill",
+   "pivot": [
+    179.4,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "9",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_9/Trampoline",
+   "pivot": [
+    170.4,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "9",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_10/Treadmill",
+   "pivot": [
+    -113.0,
+    -1.3,
+    51.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "10",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_10/Trampoline",
+   "pivot": [
+    -115.0,
+    -0.8,
+    42.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "10",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_11/Treadmill",
+   "pivot": [
+    203.8,
+    -1.3,
+    -22.6
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "11",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "TrainingStationsClient/Plot_11/Trampoline",
+   "pivot": [
+    205.8,
+    -0.8,
+    -13.6
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "11",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T1",
+   "pivot": [
+    16.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T2",
+   "pivot": [
+    32.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T3",
+   "pivot": [
+    48.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T4",
+   "pivot": [
+    64.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T5",
+   "pivot": [
+    80.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T6",
+   "pivot": [
+    96.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T7",
+   "pivot": [
+    112.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Treadmill_T8",
+   "pivot": [
+    128.0,
+    300.0,
+    0.0
+   ],
+   "primary": "Belt"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T1",
+   "pivot": [
+    16.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T2",
+   "pivot": [
+    32.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T3",
+   "pivot": [
+    48.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T4",
+   "pivot": [
+    64.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T5",
+   "pivot": [
+    80.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T6",
+   "pivot": [
+    96.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T7",
+   "pivot": [
+    112.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ReplicatedStorage",
+   "path": "StationTierModels/Trampoline_T8",
+   "pivot": [
+    128.0,
+    300.0,
+    30.0
+   ],
+   "primary": "BouncePad"
+  },
+  {
+   "service": "ServerStorage",
+   "path": "Brushtool2_Plugin_Storage/751282777_BrushtoolStampObjects/{EA0887D3-1F39-4F5C-88E9-9C2341526468}/CanopyTent",
+   "pivot": [
+    -83.5,
+    67.0,
+    78.0
+   ],
+   "primary": "Base"
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/01 Crowned Gorillox",
+   "pivot": [
+    0.0,
+    8.6,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "1",
+    "Scale": "1.4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/02 Ember Mauler",
+   "pivot": [
+    0.0,
+    7.4,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "2",
+    "Scale": "1.2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/03 Frost Yeti",
+   "pivot": [
+    0.0,
+    8.0,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "3",
+    "Scale": "1.3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/04 Jungle Bruiser",
+   "pivot": [
+    0.0,
+    6.8,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "4",
+    "Scale": "1.1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/05 Candy Smasher",
+   "pivot": [
+    0.0,
+    6.2,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "5",
+    "Scale": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/06 Shadow Kong",
+   "pivot": [
+    0.0,
+    9.8,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "6",
+    "Scale": "1.6"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/07 Dune Basher",
+   "pivot": [
+    0.0,
+    7.4,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "7",
+    "Scale": "1.2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/08 Royal Ape",
+   "pivot": [
+    0.0,
+    9.2,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "8",
+    "Scale": "1.5"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/09 Thunder Wolfen",
+   "pivot": [
+    0.0,
+    12.3,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "9",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/10 Void Raptorian",
+   "pivot": [
+    0.0,
+    12.3,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "10",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/11 Lava Warlord",
+   "pivot": [
+    0.0,
+    13.6,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "11",
+    "Scale": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/12 Glacier Warden",
+   "pivot": [
+    0.0,
+    12.9,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "12",
+    "Scale": "1.9"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/13 Plague Reaver",
+   "pivot": [
+    0.0,
+    11.6,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "13",
+    "Scale": "1.7"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/14 Solar Colossus",
+   "pivot": [
+    0.0,
+    14.3,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "14",
+    "Scale": "2.1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/15 Abyss Lurker",
+   "pivot": [
+    0.0,
+    12.9,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "15",
+    "Scale": "1.9"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/16 Bone Tyrant",
+   "pivot": [
+    0.0,
+    14.9,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "16",
+    "Scale": "2.2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/17 Ironhorn Bull",
+   "pivot": [
+    0.0,
+    8.9,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "17",
+    "Scale": "1.5"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/18 Dusk Direwolf",
+   "pivot": [
+    0.0,
+    7.7,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "18",
+    "Scale": "1.3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/19 Magma Buffalo",
+   "pivot": [
+    0.0,
+    9.4,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "19",
+    "Scale": "1.6"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/20 Frostmane Lion",
+   "pivot": [
+    0.0,
+    8.3,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "20",
+    "Scale": "1.4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/21 Thorn Boar",
+   "pivot": [
+    0.0,
+    7.7,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "21",
+    "Scale": "1.3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/22 Stormhoof Stag",
+   "pivot": [
+    0.0,
+    8.9,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "22",
+    "Scale": "1.5"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/23 Cinder Rhino",
+   "pivot": [
+    0.0,
+    10.0,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "23",
+    "Scale": "1.7"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/24 Phantom Panther",
+   "pivot": [
+    0.0,
+    7.7,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "24",
+    "Scale": "1.3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/25 Finjaw Shark",
+   "pivot": [
+    0.0,
+    8.3,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "25",
+    "Scale": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/26 Swamp Crocodon",
+   "pivot": [
+    0.0,
+    7.9,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "26",
+    "Scale": "1.9"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/27 Abyssal Megalodon",
+   "pivot": [
+    0.0,
+    9.5,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "27",
+    "Scale": "2.3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/28 Bone Gator",
+   "pivot": [
+    0.0,
+    7.5,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "28",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/29 Lava Salamander",
+   "pivot": [
+    0.0,
+    7.5,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "29",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/30 Ice Serpent",
+   "pivot": [
+    0.0,
+    8.3,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "30",
+    "Scale": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/31 Toxic Basilisk",
+   "pivot": [
+    0.0,
+    7.5,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "31",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/32 Golden Leviathan",
+   "pivot": [
+    0.0,
+    9.9,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "32",
+    "Scale": "2.4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/33 Granite Golem",
+   "pivot": [
+    0.0,
+    10.4,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "33",
+    "Scale": "1.6"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/34 Crystal Colossus",
+   "pivot": [
+    0.0,
+    11.6,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "34",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/35 Magma Golem",
+   "pivot": [
+    0.0,
+    11.0,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "35",
+    "Scale": "1.7"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/36 Mossy Ancient",
+   "pivot": [
+    0.0,
+    11.6,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "36",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/37 Frost Giant",
+   "pivot": [
+    0.0,
+    11.6,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "37",
+    "Scale": "1.8"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/38 Obsidian Sentinel",
+   "pivot": [
+    0.0,
+    12.3,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "38",
+    "Scale": "1.9"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/39 Sand Pharaoh",
+   "pivot": [
+    0.0,
+    11.0,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "39",
+    "Scale": "1.7"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "MonsterModels/40 Cosmic Guardian",
+   "pivot": [
+    0.0,
+    14.2,
+    0.0
+   ],
+   "primary": "HumanoidRootPart",
+   "attrs": {
+    "Index": "40",
+    "Scale": "2.2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/01 Common Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "StarterEgg",
+    "Index": "1",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/02 Velocity Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "SpeedEgg",
+    "Index": "2",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/03 Skybound Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "JumpEgg",
+    "Index": "3",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/04 Golden Mega Egg",
+   "pivot": [
+    0.0,
+    3.6,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "MegaEgg",
+    "Index": "4",
+    "PivotY": "3.569999933242798"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/05 Meadow Egg",
+   "pivot": [
+    0.0,
+    2.1,
+    0.0
+   ],
+   "primary": "Layer3",
+   "attrs": {
+    "EggId": "MeadowEgg",
+    "Index": "5",
+    "PivotY": "2.125"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/06 Sunny Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "SunnyEgg",
+    "Index": "6",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/07 Berry Egg",
+   "pivot": [
+    0.0,
+    3.8,
+    0.0
+   ],
+   "primary": "Layer5",
+   "attrs": {
+    "EggId": "BerryEgg",
+    "Index": "7",
+    "PivotY": "3.825000047683716"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/08 Coral Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "CoralEgg",
+    "Index": "8",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/09 Mint Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "MintEgg",
+    "Index": "9",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/10 Cloud Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "CloudEgg",
+    "Index": "10",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/11 Mud Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "MudEgg",
+    "Index": "11",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/12 Stone Egg",
+   "pivot": [
+    0.0,
+    3.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "StoneEgg",
+    "Index": "12",
+    "PivotY": "2.9749999046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/13 Moss Egg",
+   "pivot": [
+    0.0,
+    3.8,
+    0.0
+   ],
+   "primary": "Layer5",
+   "attrs": {
+    "EggId": "MossEgg",
+    "Index": "13",
+    "PivotY": "3.825000047683716"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/14 Frost Egg",
+   "pivot": [
+    0.0,
+    2.1,
+    0.0
+   ],
+   "primary": "Layer3",
+   "attrs": {
+    "EggId": "FrostEgg",
+    "Index": "14",
+    "PivotY": "2.125"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/15 Glacier Egg",
+   "pivot": [
+    0.0,
+    4.0,
+    0.0
+   ],
+   "primary": "Layer5",
+   "attrs": {
+    "EggId": "GlacierEgg",
+    "Index": "15",
+    "PivotY": "4.016250133514404"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/16 Ember Egg",
+   "pivot": [
+    0.0,
+    3.1,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "EmberEgg",
+    "Index": "16",
+    "PivotY": "3.1237499713897705"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/17 Magma Egg",
+   "pivot": [
+    0.0,
+    3.3,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "MagmaEgg",
+    "Index": "17",
+    "PivotY": "3.2725000381469727"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/18 Lava Egg",
+   "pivot": [
+    0.0,
+    3.3,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "LavaEgg",
+    "Index": "18",
+    "PivotY": "3.2725000381469727"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/19 Thunder Egg",
+   "pivot": [
+    0.0,
+    3.3,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "ThunderEgg",
+    "Index": "19",
+    "PivotY": "3.2725000381469727"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/20 Storm Egg",
+   "pivot": [
+    0.0,
+    3.3,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "StormEgg",
+    "Index": "20",
+    "PivotY": "3.2725000381469727"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/21 Toxic Egg",
+   "pivot": [
+    0.0,
+    3.3,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "ToxicEgg",
+    "Index": "21",
+    "PivotY": "3.2725000381469727"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/22 Swamp Egg",
+   "pivot": [
+    0.0,
+    3.3,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "SwampEgg",
+    "Index": "22",
+    "PivotY": "3.2725000381469727"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/23 Shadow Egg",
+   "pivot": [
+    0.0,
+    4.4,
+    0.0
+   ],
+   "primary": "Layer5",
+   "attrs": {
+    "EggId": "ShadowEgg",
+    "Index": "23",
+    "PivotY": "4.398749828338623"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/24 Void Egg",
+   "pivot": [
+    0.0,
+    2.4,
+    0.0
+   ],
+   "primary": "Layer3",
+   "attrs": {
+    "EggId": "VoidEgg",
+    "Index": "24",
+    "PivotY": "2.4437499046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/25 Crystal Egg",
+   "pivot": [
+    0.0,
+    2.4,
+    0.0
+   ],
+   "primary": "Layer3",
+   "attrs": {
+    "EggId": "CrystalEgg",
+    "Index": "25",
+    "PivotY": "2.4437499046325684"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/26 Amethyst Egg",
+   "pivot": [
+    0.0,
+    3.4,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "AmethystEgg",
+    "Index": "26",
+    "PivotY": "3.421250104904175"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/27 Ruby Egg",
+   "pivot": [
+    0.0,
+    2.5,
+    0.0
+   ],
+   "primary": "Layer3",
+   "attrs": {
+    "EggId": "RubyEgg",
+    "Index": "27",
+    "PivotY": "2.549999952316284"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/28 Emerald Egg",
+   "pivot": [
+    0.0,
+    4.6,
+    0.0
+   ],
+   "primary": "Layer5",
+   "attrs": {
+    "EggId": "EmeraldEgg",
+    "Index": "28",
+    "PivotY": "4.590000152587891"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/29 Sapphire Egg",
+   "pivot": [
+    0.0,
+    3.6,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "SapphireEgg",
+    "Index": "29",
+    "PivotY": "3.569999933242798"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/30 Topaz Egg",
+   "pivot": [
+    0.0,
+    2.5,
+    0.0
+   ],
+   "primary": "Layer3",
+   "attrs": {
+    "EggId": "TopazEgg",
+    "Index": "30",
+    "PivotY": "2.549999952316284"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/31 Candy Egg",
+   "pivot": [
+    0.0,
+    3.6,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "CandyEgg",
+    "Index": "31",
+    "PivotY": "3.569999933242798"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/32 Bubblegum Egg",
+   "pivot": [
+    0.0,
+    3.6,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "BubblegumEgg",
+    "Index": "32",
+    "PivotY": "3.569999933242798"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/33 Rainbow Egg",
+   "pivot": [
+    0.0,
+    3.7,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "RainbowEgg",
+    "Index": "33",
+    "PivotY": "3.71875"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/34 Galaxy Egg",
+   "pivot": [
+    0.0,
+    4.8,
+    0.0
+   ],
+   "primary": "Layer5",
+   "attrs": {
+    "EggId": "GalaxyEgg",
+    "Index": "34",
+    "PivotY": "4.78125"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/35 Cosmic Egg",
+   "pivot": [
+    0.0,
+    3.7,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "CosmicEgg",
+    "Index": "35",
+    "PivotY": "3.71875"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/36 Solar Egg",
+   "pivot": [
+    0.0,
+    3.9,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "SolarEgg",
+    "Index": "36",
+    "PivotY": "3.867500066757202"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/37 Lunar Egg",
+   "pivot": [
+    0.0,
+    2.8,
+    0.0
+   ],
+   "primary": "Layer3",
+   "attrs": {
+    "EggId": "LunarEgg",
+    "Index": "37",
+    "PivotY": "2.762500047683716"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/38 Royal Egg",
+   "pivot": [
+    0.0,
+    5.0,
+    0.0
+   ],
+   "primary": "Layer5",
+   "attrs": {
+    "EggId": "RoyalEgg",
+    "Index": "38",
+    "PivotY": "4.972499847412109"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/39 Dragon Egg",
+   "pivot": [
+    0.0,
+    4.0,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "DragonEgg",
+    "Index": "39",
+    "PivotY": "4.016250133514404"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "EggModels/40 Titan Egg",
+   "pivot": [
+    0.0,
+    4.2,
+    0.0
+   ],
+   "primary": "Layer4",
+   "attrs": {
+    "EggId": "TitanEgg",
+    "Index": "40",
+    "PivotY": "4.164999961853027"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/SproutPup",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Sprout Pup",
+    "EggId": "StarterEgg",
+    "FootOffset": "1.375",
+    "PetId": "SproutPup",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/BoltFox",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Bolt Fox",
+    "EggId": "SpeedEgg",
+    "FootOffset": "1.4375",
+    "PetId": "BoltFox",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/CloudHopper",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "puff",
+    "DisplayName": "Cloud Hopper",
+    "EggId": "JumpEgg",
+    "FootOffset": "1.2",
+    "PetId": "CloudHopper",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/CrownDragon",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "dragon",
+    "DisplayName": "Crown Dragon",
+    "EggId": "MegaEgg",
+    "FootOffset": "1.75",
+    "PetId": "CrownDragon",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_MeadowEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Petal Bun",
+    "EggId": "MeadowEgg",
+    "FootOffset": "1.4375000000000002",
+    "PetId": "Pet_MeadowEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_SunnyEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "bird",
+    "DisplayName": "Sunny Chick",
+    "EggId": "SunnyEgg",
+    "FootOffset": "1.4500000000000002",
+    "PetId": "Pet_SunnyEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_BerryEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Berry Bear",
+    "EggId": "BerryEgg",
+    "FootOffset": "1.4625000000000001",
+    "PetId": "Pet_BerryEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_CoralEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "blob",
+    "DisplayName": "Coral Crab",
+    "EggId": "CoralEgg",
+    "FootOffset": "1.2980000000000003",
+    "PetId": "Pet_CoralEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_MintEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "blob",
+    "DisplayName": "Mint Slime",
+    "EggId": "MintEgg",
+    "FootOffset": "1.3090000000000004",
+    "PetId": "Pet_MintEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_CloudEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "puff",
+    "DisplayName": "Cumulus",
+    "EggId": "CloudEgg",
+    "FootOffset": "1.2000000000000002",
+    "PetId": "Pet_CloudEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_MudEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Mud Pup",
+    "EggId": "MudEgg",
+    "FootOffset": "1.5125000000000002",
+    "PetId": "Pet_MudEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_StoneEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "golem",
+    "DisplayName": "Pebble Golem",
+    "EggId": "StoneEgg",
+    "FootOffset": "1.7080000000000002",
+    "PetId": "Pet_StoneEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_MossEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "golem",
+    "DisplayName": "Moss Golem",
+    "EggId": "MossEgg",
+    "FootOffset": "1.722",
+    "PetId": "Pet_MossEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_FrostEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Frost Cub",
+    "EggId": "FrostEgg",
+    "FootOffset": "1.5500000000000003",
+    "PetId": "Pet_FrostEgg",
+    "Tier": "1"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_GlacierEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "dragon",
+    "DisplayName": "Glacier Drake",
+    "EggId": "GlacierEgg",
+    "FootOffset": "1.5625",
+    "PetId": "Pet_GlacierEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_EmberEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "dragon",
+    "DisplayName": "Ember Whelp",
+    "EggId": "EmberEgg",
+    "FootOffset": "1.575",
+    "PetId": "Pet_EmberEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_MagmaEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "golem",
+    "DisplayName": "Magma Golem",
+    "EggId": "MagmaEgg",
+    "FootOffset": "1.7779999999999998",
+    "PetId": "Pet_MagmaEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_LavaEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "blob",
+    "DisplayName": "Lava Slug",
+    "EggId": "LavaEgg",
+    "FootOffset": "1.4080000000000001",
+    "PetId": "Pet_LavaEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_ThunderEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "bird",
+    "DisplayName": "Thunder Hawk",
+    "EggId": "ThunderEgg",
+    "FootOffset": "1.6125",
+    "PetId": "Pet_ThunderEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_StormEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "puff",
+    "DisplayName": "Storm Cloud",
+    "EggId": "StormEgg",
+    "FootOffset": "1.3",
+    "PetId": "Pet_StormEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_ToxicEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "blob",
+    "DisplayName": "Toxic Toad",
+    "EggId": "ToxicEgg",
+    "FootOffset": "1.4410000000000003",
+    "PetId": "Pet_ToxicEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_SwampEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "dragon",
+    "DisplayName": "Swamp Croc",
+    "EggId": "SwampEgg",
+    "FootOffset": "1.6500000000000001",
+    "PetId": "Pet_SwampEgg",
+    "Tier": "2"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_ShadowEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Shadow Cat",
+    "EggId": "ShadowEgg",
+    "FootOffset": "1.6625",
+    "PetId": "Pet_ShadowEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_VoidEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "spirit",
+    "DisplayName": "Void Wisp",
+    "EggId": "VoidEgg",
+    "FootOffset": "2.0100000000000002",
+    "PetId": "Pet_VoidEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_CrystalEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "golem",
+    "DisplayName": "Crystal Pal",
+    "EggId": "CrystalEgg",
+    "FootOffset": "1.89",
+    "PetId": "Pet_CrystalEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_AmethystEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "bird",
+    "DisplayName": "Amethyst Bat",
+    "EggId": "AmethystEgg",
+    "FootOffset": "1.7000000000000002",
+    "PetId": "Pet_AmethystEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_RubyEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "dragon",
+    "DisplayName": "Ruby Drake",
+    "EggId": "RubyEgg",
+    "FootOffset": "1.7125000000000001",
+    "PetId": "Pet_RubyEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_EmeraldEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Emerald Hog",
+    "EggId": "EmeraldEgg",
+    "FootOffset": "1.725",
+    "PetId": "Pet_EmeraldEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_SapphireEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "spirit",
+    "DisplayName": "Sapphire Wisp",
+    "EggId": "SapphireEgg",
+    "FootOffset": "2.085",
+    "PetId": "Pet_SapphireEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_TopazEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "bird",
+    "DisplayName": "Topaz Chick",
+    "EggId": "TopazEgg",
+    "FootOffset": "1.7500000000000002",
+    "PetId": "Pet_TopazEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_CandyEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Candy Cat",
+    "EggId": "CandyEgg",
+    "FootOffset": "1.7625000000000002",
+    "PetId": "Pet_CandyEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_BubblegumEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "blob",
+    "DisplayName": "Bubblegum Blob",
+    "EggId": "BubblegumEgg",
+    "FootOffset": "1.5620000000000003",
+    "PetId": "Pet_BubblegumEgg",
+    "Tier": "3"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_RainbowEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Rainbow Pony",
+    "EggId": "RainbowEgg",
+    "FootOffset": "1.7875",
+    "PetId": "Pet_RainbowEgg",
+    "Tier": "4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_GalaxyEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "spirit",
+    "DisplayName": "Galaxy Wisp",
+    "EggId": "GalaxyEgg",
+    "FootOffset": "2.16",
+    "PetId": "Pet_GalaxyEgg",
+    "Tier": "4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_CosmicEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "golem",
+    "DisplayName": "Cosmic Guardian",
+    "EggId": "CosmicEgg",
+    "FootOffset": "2.0300000000000002",
+    "PetId": "Pet_CosmicEgg",
+    "Tier": "4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_SolarEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "bird",
+    "DisplayName": "Solar Phoenix",
+    "EggId": "SolarEgg",
+    "FootOffset": "1.825",
+    "PetId": "Pet_SolarEgg",
+    "Tier": "4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_LunarEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "critter",
+    "DisplayName": "Lunar Rabbit",
+    "EggId": "LunarEgg",
+    "FootOffset": "1.8375000000000004",
+    "PetId": "Pet_LunarEgg",
+    "Tier": "4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_RoyalEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "dragon",
+    "DisplayName": "Royal Wyvern",
+    "EggId": "RoyalEgg",
+    "FootOffset": "1.85",
+    "PetId": "Pet_RoyalEgg",
+    "Tier": "4"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_DragonEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "dragon",
+    "DisplayName": "Elder Dragon",
+    "EggId": "DragonEgg",
+    "FootOffset": "1.8625000000000003",
+    "PetId": "Pet_DragonEgg",
+    "Tier": "5"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "PetModels/Pet_TitanEgg",
+   "pivot": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "primary": "Root",
+   "tags": [
+    "EggPet"
+   ],
+   "attrs": {
+    "Arch": "golem",
+    "DisplayName": "Titan Colossus",
+    "EggId": "TitanEgg",
+    "FootOffset": "2.0999999999999996",
+    "PetId": "Pet_TitanEgg",
+    "Tier": "5"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_1/Treadmill",
+   "pivot": [
+    -113.0,
+    -1.3,
+    115.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "1",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_1/Trampoline",
+   "pivot": [
+    -115.0,
+    -0.8,
+    106.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "1",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_2/Treadmill",
+   "pivot": [
+    -113.0,
+    -1.3,
+    -13.6
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "2",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_2/Trampoline",
+   "pivot": [
+    -115.0,
+    -0.8,
+    -22.6
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "2",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_3/Treadmill",
+   "pivot": [
+    203.8,
+    -1.3,
+    106.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "3",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_3/Trampoline",
+   "pivot": [
+    205.8,
+    -0.8,
+    115.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "3",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_4/Treadmill",
+   "pivot": [
+    -12.1,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "4",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_4/Trampoline",
+   "pivot": [
+    -21.1,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "4",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_5/Treadmill",
+   "pivot": [
+    -74.1,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "5",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_5/Trampoline",
+   "pivot": [
+    -83.1,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "5",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_6/Treadmill",
+   "pivot": [
+    115.4,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "6",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_6/Trampoline",
+   "pivot": [
+    106.4,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "6",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_7/Treadmill",
+   "pivot": [
+    203.8,
+    -1.3,
+    41.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "7",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_7/Trampoline",
+   "pivot": [
+    205.8,
+    -0.8,
+    50.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "7",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_8/Treadmill",
+   "pivot": [
+    53.4,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "8",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_8/Trampoline",
+   "pivot": [
+    44.4,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "8",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_9/Treadmill",
+   "pivot": [
+    179.4,
+    -1.3,
+    142.9
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "9",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_9/Trampoline",
+   "pivot": [
+    170.4,
+    -0.8,
+    144.9
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "9",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_10/Treadmill",
+   "pivot": [
+    -113.0,
+    -1.3,
+    51.4
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "10",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_10/Trampoline",
+   "pivot": [
+    -115.0,
+    -0.8,
+    42.4
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "10",
+    "StationType": "Trampoline"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_11/Treadmill",
+   "pivot": [
+    203.8,
+    -1.3,
+    -22.6
+   ],
+   "primary": "Belt",
+   "tags": [
+    "Treadmill"
+   ],
+   "attrs": {
+    "MoneyGain": "25",
+    "PlotIndex": "11",
+    "Running": "false",
+    "SpeedGain": "5",
+    "StationType": "Treadmill"
+   }
+  },
+  {
+   "service": "ServerStorage",
+   "path": "TrainingStations/Plot_11/Trampoline",
+   "pivot": [
+    205.8,
+    -0.8,
+    -13.6
+   ],
+   "primary": "BouncePad",
+   "attrs": {
+    "JumpGain": "8",
+    "MoneyGain": "30",
+    "PlotIndex": "11",
+    "StationType": "Trampoline"
+   }
+  }
+ ],
+ "staticRemotes": [
+  {
+   "name": "GrantDevStatEvent",
+   "class": "RemoteEvent",
+   "path": "GrantDevStatEvent"
+  },
+  {
+   "name": "PlaceCarriedEgg",
+   "class": "RemoteEvent",
+   "path": "PlaceCarriedEgg"
+  },
+  {
+   "name": "SelectCarriedEgg",
+   "class": "RemoteEvent",
+   "path": "SelectCarriedEgg"
+  },
+  {
+   "name": "EggInventoryNotice",
+   "class": "RemoteEvent",
+   "path": "EggInventoryNotice"
+  },
+  {
+   "name": "StationExit",
+   "class": "RemoteEvent",
+   "path": "StationExit"
+  },
+  {
+   "name": "StationRequest",
+   "class": "RemoteEvent",
+   "path": "StationRequest"
+  },
+  {
+   "name": "StationFloat",
+   "class": "RemoteEvent",
+   "path": "StationFloat"
+  },
+  {
+   "name": "IntroCutsceneEvent",
+   "class": "RemoteEvent",
+   "path": "IntroCutsceneEvent"
+  }
+ ],
+ "thirdParty": {
+  "ServerScriptService/Kohl's Admin": "346 scripts, excluded from src/ (vendor package)"
+ },
+ "scriptIndex": {
+  "src/client/StationClient.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/StationClient",
+   "class": "LocalScript"
+  },
+  "src/client/EggInventory.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/EggInventory",
+   "class": "LocalScript"
+  },
+  "src/client/AnimPack.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/AnimPack",
+   "class": "LocalScript"
+  },
+  "src/client/EggCarryClient.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/EggCarryClient",
+   "class": "LocalScript"
+  },
+  "src/client/TrailShopClient.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/TrailShopClient",
+   "class": "LocalScript"
+  },
+  "src/client/MonsterPrivacy.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/MonsterPrivacy",
+   "class": "LocalScript"
+  },
+  "src/client/JumpMinigameClient.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/JumpMinigameClient",
+   "class": "LocalScript"
+  },
+  "src/client/StationUpgradeClient.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/StationUpgradeClient",
+   "class": "LocalScript"
+  },
+  "src/client/IntroCutsceneClient.client.luau": {
+   "robloxPath": "StarterPlayer/StarterPlayerScripts/IntroCutsceneClient",
+   "class": "LocalScript"
+  },
+  "src/gui/DevPanelGui/DevPanelClient.client.luau": {
+   "robloxPath": "StarterGui/DevPanelGui/DevPanelClient",
+   "class": "LocalScript"
+  },
+  "src/gui/SpeedJumpShopGui/ShopClientController.client.luau": {
+   "robloxPath": "StarterGui/SpeedJumpShopGui/ShopClientController",
+   "class": "LocalScript"
+  },
+  "src/shared/GameConfig.luau": {
+   "robloxPath": "ReplicatedStorage/GameConfig",
+   "class": "ModuleScript"
+  },
+  "src/shared/TrailConfig.luau": {
+   "robloxPath": "ReplicatedStorage/TrailConfig",
+   "class": "ModuleScript"
+  },
+  "src/shared/StationTierConfig.luau": {
+   "robloxPath": "ReplicatedStorage/StationTierConfig",
+   "class": "ModuleScript"
+  },
+  "src/shared/ShopConfig.luau": {
+   "robloxPath": "ReplicatedStorage/ShopConfig",
+   "class": "ModuleScript"
+  },
+  "src/shared/ShopExtra.luau": {
+   "robloxPath": "ReplicatedStorage/ShopExtra",
+   "class": "ModuleScript"
+  },
+  "src/shared/ShopProductIds.luau": {
+   "robloxPath": "ReplicatedStorage/ShopProductIds",
+   "class": "ModuleScript"
+  },
+  "src/shared/ShopOrder.luau": {
+   "robloxPath": "ReplicatedStorage/ShopOrder",
+   "class": "ModuleScript"
+  },
+  "src/shared/IntroCutsceneConfig.luau": {
+   "robloxPath": "ReplicatedStorage/IntroCutsceneConfig",
+   "class": "ModuleScript"
+  },
+  "src/server/PlayerDataSave.server.luau": {
+   "robloxPath": "ServerScriptService/PlayerDataSave",
+   "class": "Script"
+  },
+  "src/server/SpeedJumpShopServer.server.luau": {
+   "robloxPath": "ServerScriptService/SpeedJumpShopServer",
+   "class": "Script"
+  },
+  "src/server/DevPanelServer.server.luau": {
+   "robloxPath": "ServerScriptService/DevPanelServer",
+   "class": "Script"
+  },
+  "src/server/eggs.server.luau": {
+   "robloxPath": "ServerScriptService/eggs",
+   "class": "Script"
+  },
+  "src/server/TabLeaderboardServer.server.luau": {
+   "robloxPath": "ServerScriptService/TabLeaderboardServer",
+   "class": "Script"
+  },
+  "src/server/LobbyStageSpeedGuard.server.luau": {
+   "robloxPath": "ServerScriptService/LobbyStageSpeedGuard",
+   "class": "Script"
+  },
+  "src/server/EconomyFix.server.luau": {
+   "robloxPath": "ServerScriptService/EconomyFix",
+   "class": "Script"
+  },
+  "src/server/StationSystem.server.luau": {
+   "robloxPath": "ServerScriptService/StationSystem",
+   "class": "Script"
+  },
+  "src/server/PetIncome.server.luau": {
+   "robloxPath": "ServerScriptService/PetIncome",
+   "class": "Script"
+  },
+  "src/server/HatchAnimation.server.luau": {
+   "robloxPath": "ServerScriptService/HatchAnimation",
+   "class": "Script"
+  },
+  "src/server/EggMonsterSpawner.server.luau": {
+   "robloxPath": "ServerScriptService/EggMonsterSpawner",
+   "class": "Script"
+  },
+  "src/server/AnimServer.server.luau": {
+   "robloxPath": "ServerScriptService/AnimServer",
+   "class": "Script"
+  },
+  "src/server/EggCarry.server.luau": {
+   "robloxPath": "ServerScriptService/EggCarry",
+   "class": "Script"
+  },
+  "src/server/TrailShopServer.server.luau": {
+   "robloxPath": "ServerScriptService/TrailShopServer",
+   "class": "Script"
+  },
+  "src/server/StageBoundary.server.luau": {
+   "robloxPath": "ServerScriptService/StageBoundary",
+   "class": "Script"
+  },
+  "src/server/EggInventory.server.luau": {
+   "robloxPath": "ServerScriptService/EggInventory",
+   "class": "Script"
+  },
+  "src/server/JumpMinigameServer.server.luau": {
+   "robloxPath": "ServerScriptService/JumpMinigameServer",
+   "class": "Script"
+  },
+  "src/server/StationUpgradeServer.server.luau": {
+   "robloxPath": "ServerScriptService/StationUpgradeServer",
+   "class": "Script"
+  },
+  "src/server/IntroCutsceneServer.server.luau": {
+   "robloxPath": "ServerScriptService/IntroCutsceneServer",
+   "class": "Script"
+  },
+  "src/serverstorage/MonsterFactory.luau": {
+   "robloxPath": "ServerStorage/MonsterFactory",
+   "class": "ModuleScript"
+  },
+  "src/serverstorage/PetFactory.luau": {
+   "robloxPath": "ServerStorage/PetFactory",
+   "class": "ModuleScript"
+  },
+  "src/serverstorage/StagePropsLib.luau": {
+   "robloxPath": "ServerStorage/StagePropsLib",
+   "class": "ModuleScript"
+  },
+  "src/serverstorage/StationTierConfig_OLD.luau": {
+   "robloxPath": "ServerStorage/StationTierConfig_OLD",
+   "class": "ModuleScript"
+  }
+ }
+}
