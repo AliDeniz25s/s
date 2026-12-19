@@ -40,3 +40,6 @@ Pet income, eggs/monsters, lobby line separation, lobby speed/jump restrictions.
 
 ## Stages
 1-3 meadow/desert/swamp (ExtendedDepth 0). 4-13 themed 1000-deep extensions (Frost..Void). 14-38 monster-named (PairId attr). Full attrs in manifest.json.
+- 2026-12-19 ServerStorage dump saved in docs/dumps/ServerStorage.md (pets are real models, monsters runtime, eggs layered blocks).
+- Studio dump cuts scripts at 20000 chars: use cat on src/ for full source.
+- Pending: Steal an Egg visual pass on eggs, pets, monsters (visual code only).

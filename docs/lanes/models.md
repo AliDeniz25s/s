@@ -5,3 +5,4 @@ Manifest: assets/models/manifest.json (pivot, primary part, tags, attrs per mode
 - ReplicatedStorage/Assets/MonsterRigs, TrainingStationsClient/Plot_N (Treadmill primary Belt, Trampoline primary BouncePad)
 - Stage props: ServerStorage/StagePropsLib builds the PropSets
 Stations: blocky style, one-by-one tiers, original tier names (StationTierConfig).
+- See docs/dumps/ServerStorage.md for the model structure notes.
