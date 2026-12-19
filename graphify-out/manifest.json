@@ -263,5 +263,41 @@
     "seen": 1797694296.8507736,
     "ast_hash": "6315e744e86df6c9c729180037de323f",
     "semantic_hash": "6315e744e86df6c9c729180037de323f"
+  },
+  "CLAUDE.md": {
+    "mtime": 1797685106.7875385,
+    "seen": 1797694297.5829291,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  "docs/context.md": {
+    "mtime": 1797694172.0,
+    "seen": 1797694297.5829313,
+    "ast_hash": "a353c36e8ca29f227b45851ce823eb14",
+    "semantic_hash": ""
+  },
+  "docs/lanes/balance.md": {
+    "mtime": 1797694172.0,
+    "seen": 1797694297.5829322,
+    "ast_hash": "a9a5e0bf76901a67b601f7cfdf8a286e",
+    "semantic_hash": ""
+  },
+  "docs/lanes/code.md": {
+    "mtime": 1797694172.0,
+    "seen": 1797694297.582933,
+    "ast_hash": "1becc97c22d4856fb07cbd46862ef0c4",
+    "semantic_hash": ""
+  },
+  "docs/lanes/models.md": {
+    "mtime": 1797694172.0,
+    "seen": 1797694297.582934,
+    "ast_hash": "c44cf44f1e7be1df67e157639d4e1e27",
+    "semantic_hash": ""
+  },
+  "docs/lanes/ui.md": {
+    "mtime": 1797694172.0,
+    "seen": 1797694297.5829349,
+    "ast_hash": "2fa80695de6bcc3de0c4964410a1e977",
+    "semantic_hash": ""
   }
 }
